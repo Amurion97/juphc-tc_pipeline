@@ -21,4 +21,4 @@ spec:
     - name: app-name
       value: "tax-calculator"
     - name: build-image
-      value: "us.icr.io/<ICR_NAMESPACE>/tax-calculator:latest"
+      value: "us.icr.io/sn-labs-ngocquaha221/tax-calculator:latest"
